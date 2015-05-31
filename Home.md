@@ -1,1 +1,1 @@
-## JavaScript Options
+### JavaScript Options
