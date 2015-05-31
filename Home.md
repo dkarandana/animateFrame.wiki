@@ -1,1 +1,1 @@
-Welcome to the animateFrame wiki!
+## JavaScript Options
