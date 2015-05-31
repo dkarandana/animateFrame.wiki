@@ -1,4 +1,1 @@
-
-
-***
-AnimateFrame.js Wiki
+> AnimateFrame.js Wiki
